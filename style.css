@@ -1,0 +1,219 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #fff;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Top Info Bar */
+.top-bar {
+  background-color: #6E5540; /* Sampled from your screenshot */
+  padding: 10px 0;
+  font-size: 14px;
+  color: #fff;
+}
+
+.top-links a {
+  margin-right: 25px;
+  color: #fff;
+  font-weight: 400;
+}
+
+.top-links i {
+  margin-left: 6px;
+  font-size: 12px;
+}
+
+.top-search i {
+  font-size: 16px;
+  color: #fff;
+}
+
+/* Navbar */
+.main-navbar {
+  background: transparent;
+  padding: 16px 0;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+  position: absolute;
+  top: 50;
+  z-index: 1000;
+}
+
+.logo-box .logo {
+  height: 48px;
+  margin-left: 40px;
+  margin-right: 100px;
+}
+
+.navbar-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+
+}
+
+.nav-links a {
+  color: #fff;
+  font-size: 15px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 40px;
+}
+
+.visit-btn {
+  background-color: #ffffff;
+  border: 1px solid #d4d4d4;
+  color: #000;
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 100px;
+  font-weight: 600;
+  transition: background-color 0.3s;
+  margin-left: 40px ;
+}
+
+.visit-btn:hover {
+  background-color: #f0f0f0;
+}
+
+/* Hero Section */
+.hero {
+  background: url('https://images.unsplash.com/photo-1587496679741-bacb88b893c5?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover;
+  height: 60vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  background: url('./Rectangle\ 1733.png') no-repeat center center/cover;
+
+}
+
+.hero-overlay {
+  padding: 30px 40px;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  color: #fff;
+  font-weight: 600;
+  text-align: center;
+
+}
+
+/* Events */
+.events, .past-events {
+  padding: 60px 5%;
+  background: #fff;
+}
+
+.events h2, .past-events h2 {
+  color: #6E5540;
+  font-size: 2em;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.card {
+  display: flex;
+  /* grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); */
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+
+}
+
+.div-dot {
+  background: white;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 6px #6E5540;
+  width: 30%;
+}
+
+.div-dot img {
+  width: 100%;
+  /* height: 180px; */
+  object-fit: cover;
+}
+
+.card-content {
+  padding: 15px;
+  color: #6E5540;
+}
+
+.card-content .date {
+  font-size: 0.8em;
+  color: #6E5540;
+}
+
+.card-content a {
+  color: #6E5540;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.load-more {
+  margin: 40px auto;
+  display: block;
+  padding: 10px 20px;
+  background: transparent;
+  border: 1px solid #6E5540;
+  color: #6E5540;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Footer */
+footer {
+  background: #6E5540;
+  color: white;
+  padding: 40px 5%;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: space-between;
+}
+
+.footer-content .col {
+  flex: 1;
+  min-width: 180px;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #555;
+  padding-top: 20px;
+  margin-top: 20px;
+}
